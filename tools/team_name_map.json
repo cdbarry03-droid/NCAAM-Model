@@ -1,0 +1,650 @@
+{
+  "Alabama": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Alabama",
+      "sportsref": "ALABAMA",
+      "torvik": "Alabama"
+    },
+    "id": 28
+  },
+  "Arizona": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Arizona",
+      "sportsref": "ARIZONA",
+      "torvik": "Arizona"
+    },
+    "id": 27
+  },
+  "Arkansas": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Arkansas",
+      "sportsref": "ARKANSAS",
+      "torvik": "Arkansas"
+    },
+    "id": 49
+  },
+  "Auburn": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Auburn",
+      "sportsref": "AUBURN",
+      "torvik": "Auburn"
+    },
+    "id": 38
+  },
+  "Baylor": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Baylor",
+      "sportsref": "BAYLOR",
+      "torvik": "Baylor"
+    },
+    "id": 30
+  },
+  "Brigham Young": {
+    "aliases": {
+      "common": [
+        "BYU"
+      ],
+      "kenpom": "Brigham Young",
+      "sportsref": "BRIGHAM-YOUNG",
+      "torvik": "BYU"
+    },
+    "id": 12
+  },
+  "Central Florida": {
+    "aliases": {
+      "common": [
+        "UCF"
+      ],
+      "kenpom": "Central Florida",
+      "sportsref": "CENTRAL-FLORIDA",
+      "torvik": "UCF"
+    },
+    "id": 14
+  },
+  "Cincinnati": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Cincinnati",
+      "sportsref": "CINCINNATI",
+      "torvik": "Cincinnati"
+    },
+    "id": 65
+  },
+  "Colorado": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Colorado",
+      "sportsref": "COLORADO",
+      "torvik": "Colorado"
+    },
+    "id": 43
+  },
+  "Connecticut": {
+    "aliases": {
+      "common": [
+        "UConn",
+        "CONN",
+        "Uconn"
+      ],
+      "kenpom": "Connecticut",
+      "sportsref": "CONNECTICUT",
+      "torvik": "Connecticut"
+    },
+    "id": 1
+  },
+  "Creighton": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Creighton",
+      "sportsref": "CREIGHTON",
+      "torvik": "Creighton"
+    },
+    "id": 33
+  },
+  "Dayton": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Dayton",
+      "sportsref": "DAYTON",
+      "torvik": "Dayton"
+    },
+    "id": 47
+  },
+  "Duke": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Duke",
+      "sportsref": "DUKE",
+      "torvik": "Duke"
+    },
+    "id": 21
+  },
+  "Florida": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Florida",
+      "sportsref": "FLORIDA",
+      "torvik": "Florida"
+    },
+    "id": 39
+  },
+  "Georgetown": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Georgetown",
+      "sportsref": "GEORGETOWN",
+      "torvik": "Georgetown"
+    },
+    "id": 51
+  },
+  "Gonzaga": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Gonzaga",
+      "sportsref": "GONZAGA",
+      "torvik": "Gonzaga"
+    },
+    "id": 24
+  },
+  "Houston": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Houston",
+      "sportsref": "HOUSTON",
+      "torvik": "Houston"
+    },
+    "id": 25
+  },
+  "Illinois": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Illinois",
+      "sportsref": "ILLINOIS",
+      "torvik": "Illinois"
+    },
+    "id": 36
+  },
+  "Indiana": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Indiana",
+      "sportsref": "INDIANA",
+      "torvik": "Indiana"
+    },
+    "id": 34
+  },
+  "Iowa": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Iowa",
+      "sportsref": "IOWA",
+      "torvik": "Iowa"
+    },
+    "id": 35
+  },
+  "Iowa St.": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Iowa St.",
+      "sportsref": "IOWA-ST",
+      "torvik": "Iowa St."
+    },
+    "id": 60
+  },
+  "Kansas": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Kansas",
+      "sportsref": "KANSAS",
+      "torvik": "Kansas"
+    },
+    "id": 22
+  },
+  "Kansas St.": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Kansas St.",
+      "sportsref": "KANSAS-ST",
+      "torvik": "Kansas St."
+    },
+    "id": 61
+  },
+  "Kentucky": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Kentucky",
+      "sportsref": "KENTUCKY",
+      "torvik": "Kentucky"
+    },
+    "id": 23
+  },
+  "Louisiana St.": {
+    "aliases": {
+      "common": [
+        "LSU",
+        "Louisiana State",
+        "La. St."
+      ],
+      "kenpom": "Louisiana St.",
+      "sportsref": "LOUISIANA-STATE",
+      "torvik": "LSU"
+    },
+    "id": 4
+  },
+  "Louisville": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Louisville",
+      "sportsref": "LOUISVILLE",
+      "torvik": "Louisville"
+    },
+    "id": 50
+  },
+  "Marquette": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Marquette",
+      "sportsref": "MARQUETTE",
+      "torvik": "Marquette"
+    },
+    "id": 32
+  },
+  "Maryland": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Maryland",
+      "sportsref": "MARYLAND",
+      "torvik": "Maryland"
+    },
+    "id": 58
+  },
+  "Memphis": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Memphis",
+      "sportsref": "MEMPHIS",
+      "torvik": "Memphis"
+    },
+    "id": 48
+  },
+  "Miami FL": {
+    "aliases": {
+      "common": [
+        "Miami (FL)",
+        "Miami",
+        "Miami Hurricanes"
+      ],
+      "kenpom": "Miami FL",
+      "sportsref": "MIAMI-FL",
+      "torvik": "Miami FL"
+    },
+    "id": 7
+  },
+  "Miami OH": {
+    "aliases": {
+      "common": [
+        "Miami (OH)",
+        "Miami Ohio",
+        "Miami RedHawks"
+      ],
+      "kenpom": "Miami OH",
+      "sportsref": "MIAMI-OH",
+      "torvik": "Miami OH"
+    },
+    "id": 8
+  },
+  "Michigan": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Michigan",
+      "sportsref": "MICHIGAN",
+      "torvik": "Michigan"
+    },
+    "id": 54
+  },
+  "Michigan St.": {
+    "aliases": {
+      "common": [
+        "Michigan State",
+        "Mich. St.",
+        "MSU"
+      ],
+      "kenpom": "Michigan St.",
+      "sportsref": "MICHIGAN-STATE",
+      "torvik": "Michigan St."
+    },
+    "id": 18
+  },
+  "Minnesota": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Minnesota",
+      "sportsref": "MINNESOTA",
+      "torvik": "Minnesota"
+    },
+    "id": 56
+  },
+  "Mississippi": {
+    "aliases": {
+      "common": [
+        "Ole Miss"
+      ],
+      "kenpom": "Mississippi",
+      "sportsref": "MISSISSIPPI",
+      "torvik": "Mississippi"
+    },
+    "id": 5
+  },
+  "Mississippi St.": {
+    "aliases": {
+      "common": [
+        "Miss. St.",
+        "Mississippi State",
+        "MSU"
+      ],
+      "kenpom": "Mississippi St.",
+      "sportsref": "MISSISSIPPI-STATE",
+      "torvik": "Mississippi St."
+    },
+    "id": 6
+  },
+  "Nebraska": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Nebraska",
+      "sportsref": "NEBRASKA",
+      "torvik": "Nebraska"
+    },
+    "id": 57
+  },
+  "North Carolina": {
+    "aliases": {
+      "common": [
+        "UNC",
+        "N. Carolina",
+        "N Carolina"
+      ],
+      "kenpom": "North Carolina",
+      "sportsref": "NORTH-CAROLINA",
+      "torvik": "North Carolina"
+    },
+    "id": 2
+  },
+  "North Carolina St.": {
+    "aliases": {
+      "common": [
+        "NC State",
+        "N.C. State",
+        "NCSU"
+      ],
+      "kenpom": "North Carolina St.",
+      "sportsref": "NORTH-CAROLINA-STATE",
+      "torvik": "N.C. State"
+    },
+    "id": 20
+  },
+  "Northwestern": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Northwestern",
+      "sportsref": "NORTHWESTERN",
+      "torvik": "Northwestern"
+    },
+    "id": 55
+  },
+  "Ohio St.": {
+    "aliases": {
+      "common": [
+        "Ohio State",
+        "OSU"
+      ],
+      "kenpom": "Ohio St.",
+      "sportsref": "OHIO-STATE",
+      "torvik": "Ohio St."
+    },
+    "id": 17
+  },
+  "Oklahoma": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Oklahoma",
+      "sportsref": "OKLAHOMA",
+      "torvik": "Oklahoma"
+    },
+    "id": 44
+  },
+  "Oklahoma St.": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Oklahoma St.",
+      "sportsref": "OKLAHOMA-ST",
+      "torvik": "Oklahoma St."
+    },
+    "id": 62
+  },
+  "Oregon": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Oregon",
+      "sportsref": "OREGON",
+      "torvik": "Oregon"
+    },
+    "id": 42
+  },
+  "Penn St.": {
+    "aliases": {
+      "common": [
+        "Penn State",
+        "PSU"
+      ],
+      "kenpom": "Penn St.",
+      "sportsref": "PENN-STATE",
+      "torvik": "Penn St."
+    },
+    "id": 16
+  },
+  "Pittsburgh": {
+    "aliases": {
+      "common": [
+        "Pitt"
+      ],
+      "kenpom": "Pittsburgh",
+      "sportsref": "PITTSBURGH",
+      "torvik": "Pittsburgh"
+    },
+    "id": 15
+  },
+  "Purdue": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Purdue",
+      "sportsref": "PURDUE",
+      "torvik": "Purdue"
+    },
+    "id": 26
+  },
+  "Rutgers": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Rutgers",
+      "sportsref": "RUTGERS",
+      "torvik": "Rutgers"
+    },
+    "id": 59
+  },
+  "San Diego St.": {
+    "aliases": {
+      "common": [
+        "San Diego State",
+        "SDSU"
+      ],
+      "kenpom": "San Diego St.",
+      "sportsref": "SAN-DIEGO-STATE",
+      "torvik": "San Diego St."
+    },
+    "id": 19
+  },
+  "Southern California": {
+    "aliases": {
+      "common": [
+        "USC",
+        "So. California",
+        "S. California"
+      ],
+      "kenpom": "Southern California",
+      "sportsref": "SOUTHERN-CALIFORNIA",
+      "torvik": "Southern California"
+    },
+    "id": 3
+  },
+  "Southern Methodist": {
+    "aliases": {
+      "common": [
+        "SMU"
+      ],
+      "kenpom": "Southern Methodist",
+      "sportsref": "SOUTHERN-METHODIST",
+      "torvik": "SMU"
+    },
+    "id": 13
+  },
+  "St. John's": {
+    "aliases": {
+      "common": [
+        "Saint John's",
+        "St Johns",
+        "SJU"
+      ],
+      "kenpom": "St. John's",
+      "sportsref": "ST-JOHNS-NY",
+      "torvik": "St. John's"
+    },
+    "id": 9
+  },
+  "Stanford": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Stanford",
+      "sportsref": "STANFORD",
+      "torvik": "Stanford"
+    },
+    "id": 53
+  },
+  "Syracuse": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Syracuse",
+      "sportsref": "SYRACUSE",
+      "torvik": "Syracuse"
+    },
+    "id": 52
+  },
+  "Tennessee": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Tennessee",
+      "sportsref": "TENNESSEE",
+      "torvik": "Tennessee"
+    },
+    "id": 29
+  },
+  "Texas": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Texas",
+      "sportsref": "TEXAS",
+      "torvik": "Texas"
+    },
+    "id": 40
+  },
+  "Texas Christian": {
+    "aliases": {
+      "common": [
+        "TCU"
+      ],
+      "kenpom": "Texas Christian",
+      "sportsref": "TEXAS-CHRISTIAN",
+      "torvik": "TCU"
+    },
+    "id": 10
+  },
+  "Texas Tech": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Texas Tech",
+      "sportsref": "TEXAS-TECH",
+      "torvik": "Texas Tech"
+    },
+    "id": 64
+  },
+  "UCLA": {
+    "aliases": {
+      "common": [],
+      "kenpom": "UCLA",
+      "sportsref": "UCLA",
+      "torvik": "UCLA"
+    },
+    "id": 41
+  },
+  "Villanova": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Villanova",
+      "sportsref": "VILLANOVA",
+      "torvik": "Villanova"
+    },
+    "id": 31
+  },
+  "Virginia": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Virginia",
+      "sportsref": "VIRGINIA",
+      "torvik": "Virginia"
+    },
+    "id": 45
+  },
+  "Virginia Commonwealth": {
+    "aliases": {
+      "common": [
+        "VCU"
+      ],
+      "kenpom": "Virginia Commonwealth",
+      "sportsref": "VIRGINIA-COMMONWEALTH",
+      "torvik": "VCU"
+    },
+    "id": 11
+  },
+  "West Virginia": {
+    "aliases": {
+      "common": [],
+      "kenpom": "West Virginia",
+      "sportsref": "WEST-VIRGINIA",
+      "torvik": "West Virginia"
+    },
+    "id": 63
+  },
+  "Wisconsin": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Wisconsin",
+      "sportsref": "WISCONSIN",
+      "torvik": "Wisconsin"
+    },
+    "id": 37
+  },
+  "Xavier": {
+    "aliases": {
+      "common": [],
+      "kenpom": "Xavier",
+      "sportsref": "XAVIER",
+      "torvik": "Xavier"
+    },
+    "id": 46
+  }
+}

@@ -1,0 +1,29 @@
+# Secrets & credentials
+.env
+credentials.json
+token.json
+
+# Data & model artifacts (too large / regenerable)
+.tmp/
+
+# Evan Miya raw downloads (.numbers files)
+*.numbers
+
+# Excel working files
+~$*.xlsx
+
+# Python virtual environment
+venv/
+venv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
